@@ -85,3 +85,7 @@ async def api_tle(
         if not db.query(User).filter(User.id == payload.get("sub")).first():
             raise HTTPException(status_code=401, detail="Operator account not found")
     return await get_tle_group(db, group=group, force_refresh=force_refresh)
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
