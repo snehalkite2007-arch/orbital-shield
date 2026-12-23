@@ -6,7 +6,7 @@ A full-stack study and viva drill web application that helps students organize s
 
 - **Frontend App:** [https://viva-prep-operator-frontend.onrender.com](https://viva-prep-operator-frontend.onrender.com)
 - **Backend API Docs:** [https://viva-prep-operator.onrender.com/docs](https://viva-prep-operator.onrender.com/docs)
-- **LIVE DEMO - https://viva-prep-operator-1.onrender.com
+- **LIVE DEMO :** https://viva-prep-operator-1.onrender.com
 
 ## Features
 
