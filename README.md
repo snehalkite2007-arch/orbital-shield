@@ -2,6 +2,12 @@
 
 A full-stack study and viva drill web application that helps students organize subjects and modules, upload college PDF notes to generate viva/exam questions, add manual flashcards, and review due cards.
 
+## Live Demo
+
+- **Frontend App:** [https://viva-prep-operator-frontend.onrender.com](https://viva-prep-operator-frontend.onrender.com)
+- **Backend API Docs:** [https://viva-prep-operator.onrender.com/docs](https://viva-prep-operator.onrender.com/docs)
+LIVE DEMO - https://viva-prep-operator-1.onrender.com
+
 ## Features
 
 - **Subject & Module Management:** Create and organize subjects and modules (e.g., `OPERATING SYSTEM` / `CSC307`) with filtering across all subjects.
@@ -34,8 +40,3 @@ viva-prep-operator/
     ├── package.json
     └── vite.config.js
 
-## Live Demo
-
-- **Frontend App:** [https://your-frontend-site.onrender.com](https://your-frontend-site.onrender.com)
-- **Backend API Docs:** [https://viva-prep-operator.onrender.com/docs](https://viva-prep-operator.onrender.com/docs)
-LIVE DEMO -https://viva-prep-operator-1.onrender.com/
