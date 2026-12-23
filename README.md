@@ -33,3 +33,9 @@ viva-prep-operator/
     ├── index.html
     ├── package.json
     └── vite.config.js
+
+## Live Demo
+
+- **Frontend App:** [https://your-frontend-site.onrender.com](https://your-frontend-site.onrender.com)
+- **Backend API Docs:** [https://viva-prep-operator.onrender.com/docs](https://viva-prep-operator.onrender.com/docs)
+LIVE DEMO -https://viva-prep-operator-1.onrender.com/
